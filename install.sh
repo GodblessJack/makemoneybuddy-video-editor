@@ -14,6 +14,10 @@ need curl
 need tar
 need python3
 
+if [ "$(uname -s)" != "Darwin" ]; then
+  fail "这个安装入口用于 macOS Apple Silicon；Windows/Linux 的 OpenFilm-only 安装另见仓库说明。"
+fi
+
 if ! command -v uv >/dev/null 2>&1; then
   say "安装 uv..."
   curl -LsSf https://astral.sh/uv/install.sh | sh

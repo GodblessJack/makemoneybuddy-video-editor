@@ -14,7 +14,7 @@
 
 ## 一键安装
 
-macOS / Linux：
+macOS Apple Silicon（完整口播链路）：
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/GodblessJack/makemoneybuddy-video-editor/main/install.sh | bash
