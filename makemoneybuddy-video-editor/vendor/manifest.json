@@ -1,0 +1,22 @@
+{
+  "cangshu": {
+    "repository": "https://github.com/QQTangBa/cangshu-koubo-video-skills",
+    "commit": "9be558bd2470f15043236e3dbdc95d575e803df2",
+    "commit_date": "2026-11-10T22:19:30+08:00",
+    "skills": [
+      "cangshu-koubo-wudongxiao",
+      "cangshu-koubo-motion-edit"
+    ],
+    "license": "Apache-2.0"
+  },
+  "openfilm": {
+    "package": "openfilm",
+    "version": "0.5.2",
+    "license": "MIT",
+    "installation": "runtime-cache"
+  },
+  "runtime_notes": {
+    "macos_full": "Apple Silicon only for MLX transcription and Vision matting",
+    "windows_initial": "OpenFilm motion works; automatic Cangshu talking-head cleanup is not yet a supported Windows capability"
+  }
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "MakeMoneybuddy 视频剪辑"
+  short_description: "MakeMoneybuddy 的口播精剪与动效成片工作流"
+  brand_color: "#E35D3B"
+  default_prompt: "Use $makemoneybuddy-video-editor to help me edit this talking-head video and decide whether it needs motion graphics."
